@@ -2,6 +2,7 @@ import { API_KEY } from '../../../lib/constants';
 import { post } from '../../../../src/utils/rest';
 
 const successRes = Promise.resolve({
+  ok: true,
   json: () =>
     Promise.resolve({
       message: 'hello world',
