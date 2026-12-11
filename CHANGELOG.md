@@ -1,3 +1,24 @@
+# v2.8.3 (Fri Dec 11 2026)
+
+#### 🐛 Bug Fix
+
+- Use the built-in GitHub token for SDK publishing [#161](https://github.com/magiclabs/magic-admin-js/pull/161) ([@josh-payward](https://github.com/josh-payward))
+- Reject failed HTTP responses in the Admin SDK [#160](https://github.com/magiclabs/magic-admin-js/pull/160) ([@josh-payward](https://github.com/josh-payward))
+- fix: validate DID issuers and bind token metadata (WAL-391) [#159](https://github.com/magiclabs/magic-admin-js/pull/159) ([@erniey-kraken](https://github.com/erniey-kraken))
+- Bump .nvmrc Node to 22.23.4 (INC-3091) [#158](https://github.com/magiclabs/magic-admin-js/pull/158) ([@jerry-payward](https://github.com/jerry-payward))
+- Add Nautilus SecureSDLC workflow [#157](https://github.com/magiclabs/magic-admin-js/pull/157) ([@jkosik-832gh8qwebc8](https://github.com/jkosik-832gh8qwebc8))
+- update token [#149](https://github.com/magiclabs/magic-admin-js/pull/149) ([@Ethella](https://github.com/Ethella))
+
+#### Authors: 5
+
+- [@erniey-kraken](https://github.com/erniey-kraken)
+- [@jerry-payward](https://github.com/jerry-payward)
+- [@jkosik-832gh8qwebc8](https://github.com/jkosik-832gh8qwebc8)
+- [@josh-payward](https://github.com/josh-payward)
+- Jerry Liu ([@Ethella](https://github.com/Ethella))
+
+---
+
 # v2.8.2 (Fri Oct 10 2025)
 
 #### 🐛 Bug Fix
