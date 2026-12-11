@@ -7,13 +7,22 @@ import { createServiceError } from '../core/sdk-exceptions';
  * Performs a `fetch` to the given URL with the configured `init` object.
  */
 async function emitRequest<TResponse>(url: string, init?: RequestInit): Promise<Partial<TResponse>> {
-  const response = await fetch(url, init)
-    .then((res) => res.json())
-    .catch((err) => {
-      throw createServiceError(err);
-    });
+  const response = await fetch(url, init).catch((err) => {
+    throw createServiceError(err);
+  });
 
-  return response;
+  if (!response.ok) {
+    const body = await response.json().catch(() => null);
+    const details =
+      body !== null && typeof body === 'object' && !Array.isArray(body)
+        ? body
+        : { detail: body ?? response.statusText };
+    throw createServiceError({ ...details, status: response.status });
+  }
+
+  return response.json().catch((err) => {
+    throw createServiceError(err);
+  });
 }
 
 /**
